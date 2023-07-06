@@ -12,6 +12,7 @@
 |8|Module specifications|[#8](../issues/8)|Not started|Not yet created|
 |9|Data transcodifier|[#9](../issues/9)|Not started|Not yet created|
 |10|_placeholder_|[#10](../issues/10)|Not started|Not yet created|
-|11|WoW for implementation|[#11](../issues/11)|Not started|Not yet created|
+|11|_placeholder_|[#10](../issues/10)|Not started|Not yet created|
+|12|WoW for implementation|[#11](../issues/11)|Not started|Not yet created|
 
 
