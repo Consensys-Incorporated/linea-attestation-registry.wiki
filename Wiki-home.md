@@ -9,7 +9,7 @@
 |5|Schema specifications|[#5](../issues/5)|Not started|Not yet created|
 |6|Smart contracts upgradability|[#6](../issues/6)|Not started|Not yet created|
 |7|Attestation data low level persistence|[#7](../issues/7)|Not started|Not yet created|
-|8|_placeholder_|[#8](../issues/8)|Not started|Not yet created|
+|8|Module specifications|[#8](../issues/8)|Not started|Not yet created|
 |9|_placeholder_|[#9](../issues/9)|Not started|Not yet created|
 |10|_placeholder_|[#10](../issues/10)|Not started|Not yet created|
 |11|_placeholder_|[#11](../issues/11)|Not started|Not yet created|
