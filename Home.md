@@ -2,7 +2,7 @@
 
 |#      |Name |Issue # |Status|Wiki page|
 |-------|-----|--------|------|---------|
-|1|Introduction|[#1](../issues/1)|Validated|[link](WikiPage)|
+|1|Introduction|[#1](../issues/1)|Validated|[link](Topic-1-‐-Objectives-&-Goals-of-the-Linea-Attestation-Registry-%231)|
 |2|Schema specifications|[#2](../issues/2)|WIP|Not yet created|
 |3|Conceptual Data Model|[#3](../issues/3)|WIP|Not yet created|
 |4|Actors and User interactions|[#4](../issues/4)|WIP|Not yet created|
