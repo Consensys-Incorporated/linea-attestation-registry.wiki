@@ -13,6 +13,6 @@
 |9|Module specifications|[#9](../issues/9)|Not started|Not yet created|
 |10|WoW for implementation|[#10](../issues/10)|Not started|Not yet created|
 |11|_placeholder_|[#11](../issues/11)|Not started|Not yet created|
-|12|Residual technical challenges|[#12](../issues/12)|WIP|Not yet created|
+|12|Residual technical challenges|[#12](../issues/12)|Not started|Not yet created|
 
 
