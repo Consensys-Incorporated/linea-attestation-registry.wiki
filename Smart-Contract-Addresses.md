@@ -2,8 +2,8 @@
 
 Contract | Address
 -- | --
-Router | [0x98a6C094B8e804b84C619C3Eaf1DE523389F7039](https://goerli.lineascan.build/address/0x98a6C094B8e804b84C619C3Eaf1DE523389F7039)
-Attestation Registry | [0x05Bf06d3E7C02aa2F0FC54554a03696861348321](https://goerli.lineascan.build/address/0x05bf06d3e7c02aa2f0fc54554a03696861348321)
-Module Registry | [0xc064DdB7CB99f279017043a18133E143740509Fa](https://goerli.lineascan.build/address/0xc064DdB7CB99f279017043a18133E143740509Fa)
-Portal Registry | [0x83eEAA59D6d707d3044a7CB47E865c5Bf7375dB5](https://goerli.lineascan.build/address/0x83eEAA59D6d707d3044a7CB47E865c5Bf7375dB5)
-Schema Registry | [0x7A977275E2D035295537c4f6322ED3D77e372C79](https://goerli.lineascan.build/address/0x7A977275E2D035295537c4f6322ED3D77e372C79)
+Router | [0x736c78b2f2cBf4F921E8551b2acB6A5Edc9177D5](https://goerli.lineascan.build/address/0x736c78b2f2cBf4F921E8551b2acB6A5Edc9177D5)
+Attestation Registry | [0xC765F28096F6121C2F2b82D35A4346280164428b](https://goerli.lineascan.build/address/0xC765F28096F6121C2F2b82D35A4346280164428b)
+Module Registry | [0x1a20b2CFA134686306436D2c9f778D7eC6c43A43](https://goerli.lineascan.build/address/0x1a20b2CFA134686306436D2c9f778D7eC6c43A43)
+Portal Registry | [0x506f88a5Ca8D5F001f2909b029738A40042e42a6](https://goerli.lineascan.build/address/0x506f88a5Ca8D5F001f2909b029738A40042e42a6)
+Schema Registry | [0xB2c4Da1f8F08A0CA25862509E5431289BE2b598B](https://goerli.lineascan.build/address/0xB2c4Da1f8F08A0CA25862509E5431289BE2b598B)
