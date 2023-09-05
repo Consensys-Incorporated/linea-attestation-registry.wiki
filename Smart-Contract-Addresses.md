@@ -17,3 +17,22 @@ AttestationRegistry | [0x3de3893aa4Cdea029e84e75223a152FD08315138](https://linea
 ModuleRegistry | [0xf851513A732996F22542226341748f3C9978438f](https://lineascan.build/address/0xf851513A732996F22542226341748f3C9978438f)
 PortalRegistry | [0xd5d61e4ECDf6d46A63BfdC262af92544DFc19083](https://lineascan.build/address/0xd5d61e4ECDf6d46A63BfdC262af92544DFc19083)
 SchemaRegistry | [0x0f95dCec4c7a93F2637eb13b655F2223ea036B59](https://lineascan.build/address/0x0f95dCec4c7a93F2637eb13b655F2223ea036B59)
+
+
+
+# RPC Endpoints
+
+## Linea Goerli Testnet
+
+**RPC URL:** https://linea-goerli.infura.io/v3/
+**Chain ID:** 59140
+**Currency Symbol:** LineaETH
+**Explorer:** https://goerli.lineascan.build
+
+## Linea Mainnet
+
+**RPC URL:** https://rpc.linea.build
+**Chain ID:** 59144
+**Currency Symbol:** ETH
+**Explorer:** https://lineascan.build/
+
